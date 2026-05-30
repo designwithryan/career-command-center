@@ -1,0 +1,1276 @@
+[
+  {
+    "id": "1",
+    "text": "Tell me about yourself.",
+    "idealAnswer": "- Time: 90 seconds max\n- Framework: Golden Circle\n- Structure:\n- WHY: \"I believe design leaders should build the systems and culture that let designers do their best work.\"\n- HOW: \"I do that by scaling design systems, building design ops, and coaching designers.\"\n- WHAT: \"At Anaconda, I scaled from 4 to 16+ designers and built a design system adopted by 85%+ of teams.\"\n- CLOSE: \"I'm now looking for a Head of Design or Design Manager role where I can do that at a company that values craft and impact.\"\n---",
+    "category": "intro",
+    "round": "recruiter",
+    "company": null,
+    "tags": [
+      "recruiter"
+    ]
+  },
+  {
+    "id": "2",
+    "text": "What do you know about our company and why do you want to work here?",
+    "idealAnswer": "- Time: 1–2 minutes\n- Do your homework before the call — be specific, not generic\n- Structure:\n- Name something specific about the company (product, mission, recent news)\n- Connect it to your WHY\n- Say what about this role appeals to you specifically\n- Never say: \"I love your products\" or \"You're growing fast\"\n---",
+    "category": "general",
+    "round": "recruiter",
+    "company": null,
+    "tags": [
+      "recruiter"
+    ]
+  },
+  {
+    "id": "3",
+    "text": "Walk me through your most recent role.",
+    "idealAnswer": "- Time: 2–3 minutes\n- Framework: SCR\n- Structure:\n- Situation: \"I joined Anaconda during Series C with a 4-person design team.\"\n- Scope: \"I owned team scaling, design system, design ops, and research operations.\"\n- Impact: \"Scaled to 16+ designers. Design system at 85%+ adoption. Handoff time reduced ~40%.\"\n---",
+    "category": "general",
+    "round": "recruiter",
+    "company": null,
+    "tags": [
+      "recruiter"
+    ]
+  },
+  {
+    "id": "4",
+    "text": "What attracted you to this role specifically?",
+    "idealAnswer": "- Time: 1 minute\n- Connect the role to your next growth step\n- Be specific to THIS company and THIS role — not generic\n- Example: \"I've built design systems and ops at Series C scale. I want to see how that translates at a company like yours where [specific reason].\"\n---",
+    "category": "general",
+    "round": "recruiter",
+    "company": null,
+    "tags": [
+      "recruiter"
+    ]
+  },
+  {
+    "id": "5",
+    "text": "Why are you leaving your current/last role?",
+    "idealAnswer": "- Time: 30–60 seconds\n- Your answer: \"Anaconda was acquired by Outerbounds. There was a reduction in force and my role was eliminated. It clarified what I want next, which is [specific thing].\"\n- Never: blame the company, express bitterness, or speak negatively about leadership\n---",
+    "category": "general",
+    "round": "recruiter",
+    "company": null,
+    "tags": [
+      "recruiter"
+    ]
+  },
+  {
+    "id": "6",
+    "text": "What's your experience with [design systems / design ops / thing in JD]?",
+    "idealAnswer": "- Time: 1–2 minutes\n- Lead with the proof point, then 2–3 specifics, then impact\n- Example: \"I launched the design system at Anaconda — 0 to 85%+ adoption, 70+ components, reduced duplicate UI patterns by 77%, improved delivery velocity 35%.\"\n---",
+    "category": "design-systems",
+    "round": "recruiter",
+    "company": null,
+    "tags": [
+      "recruiter"
+    ]
+  },
+  {
+    "id": "7",
+    "text": "What are your salary expectations?",
+    "idealAnswer": "- Time: 30 seconds\n- Market reference (Berlin, 2025–2026):\n- Design Manager: €75K–€105K base\n- Head of Design: €90K–€130K base\n- Design Director: €110K–€160K base\n- Give a specific range, not \"whatever you think is fair\"\n- Example: \"Based on the scope and the Berlin market, I'm targeting €[X]–€[Y]. Happy to discuss the full package.\"\n---",
+    "category": "logistics",
+    "round": "recruiter",
+    "company": null,
+    "tags": [
+      "recruiter"
+    ]
+  },
+  {
+    "id": "8",
+    "text": "Do you have any questions for me?",
+    "idealAnswer": "- Always ask 3–4 questions. Never skip this.\n- Best questions for recruiters:\n1. \"What does success look like in the first 90 days?\"\n2. \"Can you tell me about the design team structure and who I'd report to?\"\n3. \"What's the current state of design at the company — where are the biggest gaps?\"\n4. \"What's the interview process and timeline from here?\"\n---\n**Market Research Finding:** Recruiters for design system roles often probe on adoption strategy, org alignment, and cross-team influence. They want evidence that you didn't just build something — you got teams to use it.",
+    "category": "general",
+    "round": "recruiter",
+    "company": null,
+    "tags": [
+      "recruiter"
+    ]
+  },
+  {
+    "id": "9",
+    "text": "What does a successful design system mean to you beyond adoption metrics?",
+    "idealAnswer": "- Time: 1–2 minutes\n- Your answer: \"A successful design system does three things: it accelerates product delivery by reducing decision-making overhead, it improves quality by encoding best practices, and critically, it shifts the culture so teams see it as a strategic asset, not a constraint. Numbers matter — adoption rate, velocity improvement, consistency — but the real win is when teams can't imagine building without it.\"",
+    "category": "design-systems",
+    "round": "recruiter",
+    "company": null,
+    "tags": [
+      "recruiter"
+    ]
+  },
+  {
+    "id": "10",
+    "text": "How do you measure design system success?",
+    "idealAnswer": "- Time: 1–2 minutes\n- Key metrics to mention:\n1. **Adoption rate:** teams actively using (85%+ at Anaconda, not just \"aware of\")\n2. **Velocity impact:** time saved per team per sprint (you achieved 35% delivery improvement)\n3. **Quality metrics:** reduction in duplicate patterns (77% at Anaconda)\n4. **Org adoption:** number of products, teams, orgs using the system\n5. **Contribution rate:** % of components that came from product teams, not just DS team\n6. **Time-to-market for new features**\n---\n**Market Research Finding:** Design Director interviews at German tech companies focus heavily on strategic alignment, cross-functional leadership, and org maturity. They expect you to have shaped business decisions, not just led design execution.",
+    "category": "design-systems",
+    "round": "recruiter",
+    "company": null,
+    "tags": [
+      "recruiter"
+    ]
+  },
+  {
+    "id": "11",
+    "text": "How do you see design's role in shaping company strategy?",
+    "idealAnswer": "- Time: 1–2 minutes\n- Your answer: \"Design leadership means having a voice in strategy, not just executing it. At Anaconda I partnered with product and business leadership to identify opportunities where user insight could unlock new markets or revenue streams. Design's job is to translate what we learn from users into business impact — retention, adoption, differentiation.\"",
+    "category": "leadership",
+    "round": "recruiter",
+    "company": null,
+    "tags": [
+      "recruiter"
+    ]
+  },
+  {
+    "id": "12",
+    "text": "Have you worked in a startup / scale-up / public company environment?",
+    "idealAnswer": "- Be clear about which phases you've navigated\n- Anaconda at Series C is particularly strong for Director-level — shows you've scaled through growth inflection\n---",
+    "category": "team-building",
+    "round": "recruiter",
+    "company": null,
+    "tags": [
+      "recruiter"
+    ]
+  },
+  {
+    "id": "13",
+    "text": "Walk me through your portfolio.",
+    "idealAnswer": "- Open with a framing sentence before diving in\n- Example: \"I've selected three projects that together show how I think about design at org level and product level. I'll walk through each one.\"\n- Then present your case studies\n---",
+    "category": "general",
+    "round": "hm",
+    "company": null,
+    "tags": [
+      "hm"
+    ]
+  },
+  {
+    "id": "14",
+    "text": "Tell me about the design system you built.",
+    "idealAnswer": "- Use your Anaconda Design System story\n- Key decisions to highlight:\n1. Why you positioned it as an operational accelerator, not a design-only initiative\n2. Why you chose incremental rollout over big-bang launch\n3. How you handled resistance from teams\n4. How you measured adoption (not just \"teams have access\" but \"teams are building with it\")\n- Key metrics: 0→85%+ adoption, 77% duplicate pattern reduction, 35% delivery velocity improvement, ~40% handoff gap reduction\n---",
+    "category": "design-systems",
+    "round": "hm",
+    "company": null,
+    "tags": [
+      "hm"
+    ]
+  },
+  {
+    "id": "15",
+    "text": "How did you scale the design team from 4 to 16+? What was your hiring philosophy?",
+    "idealAnswer": "- Framework: SCR\n- Key points:\n- Hired for T-shape and mindset over portfolio polish\n- Built for complementary strengths, not 10 copies of the same person\n- Used 30-60-90 onboarding model\n- Senior hires: assessed ambiguity tolerance and cross-functional communication\n- Junior/mid hires: looked at growth trajectory and coachability over current execution\n---",
+    "category": "team-building",
+    "round": "hm",
+    "company": null,
+    "tags": [
+      "hm"
+    ]
+  },
+  {
+    "id": "16",
+    "text": "Tell me about a time you had to make a hard leadership decision.",
+    "idealAnswer": "- Framework: SCR\n- Prepare a specific story — not vague\n- Show the tension, the options you considered, what you decided and why, and the outcome\n- End with what you learned\n---",
+    "category": "leadership",
+    "round": "hm",
+    "company": null,
+    "tags": [
+      "hm"
+    ]
+  },
+  {
+    "id": "17",
+    "text": "How do you approach design ops and governance without slowing teams down?",
+    "idealAnswer": "- Your answer: \"Good governance should enable autonomy, not block it. At Anaconda I established review checkpoints, contribution models, and documentation standards — but the goal was always to help teams move faster with confidence, not to add approval layers.\"\n- Give a specific example of how governance created speed (e.g. design system reducing decision fatigue)\n---",
+    "category": "team-building",
+    "round": "hm",
+    "company": null,
+    "tags": [
+      "hm"
+    ]
+  },
+  {
+    "id": "18",
+    "text": "Tell me about a time design and engineering were misaligned. How did you handle it?",
+    "idealAnswer": "- Framework: SCR\n- Show that you understand engineering constraints and partner, not dictate\n- Key: did you fix the relationship as well as the problem?\n---",
+    "category": "intro",
+    "round": "hm",
+    "company": null,
+    "tags": [
+      "hm"
+    ]
+  },
+  {
+    "id": "19",
+    "text": "How did you influence product roadmap decisions as a design leader?",
+    "idealAnswer": "- Give a specific example where design input changed a product decision\n- Show that you spoke in business terms, not design terms\n- Example format: \"In [context], product was planning to [direction]. I brought user data showing [insight]. I made the business case for [alternative direction]. We changed course and [outcome].\"\n---",
+    "category": "leadership",
+    "round": "hm",
+    "company": null,
+    "tags": [
+      "hm"
+    ]
+  },
+  {
+    "id": "20",
+    "text": "What's your leadership philosophy?",
+    "idealAnswer": "- Framework: Golden Circle\n- Your answer should be opinionated, specific, and yours — not a LinkedIn cliché\n- Example: \"I believe design leadership is about building infrastructure, not just shipping products. My job is to clear the path for designers to do their best work, not to be the best designer in the room.\"\n- Back it up with a specific example\n---",
+    "category": "leadership",
+    "round": "hm",
+    "company": null,
+    "tags": [
+      "hm"
+    ]
+  },
+  {
+    "id": "21",
+    "text": "What would you do in your first 90 days in this role?",
+    "idealAnswer": "- Structure: 3 phases\n1. Listen and assess (weeks 1–4): understand the team, the products, the culture, the biggest gaps\n2. Stabilize (weeks 5–8): identify 1–2 quick wins to build trust and prove value\n3. Propose (weeks 9–12): present a design strategy and roadmap based on what you've learned\n- Show you won't come in with all the answers on day one\n---",
+    "category": "general",
+    "round": "hm",
+    "company": null,
+    "tags": [
+      "hm"
+    ]
+  },
+  {
+    "id": "22",
+    "text": "Tell me about a time you pushed back on a business decision and what happened.",
+    "idealAnswer": "- Framework: SCR\n- Show you pushed back with data and reasoning, not ego\n- Show you can disagree and commit once a decision is made\n- End with what happened — even if you \"lost,\" show the relationship was maintained\n---",
+    "category": "intro",
+    "round": "hm",
+    "company": null,
+    "tags": [
+      "hm"
+    ]
+  },
+  {
+    "id": "23",
+    "text": "What does great design leadership look like to you?",
+    "idealAnswer": "- Be opinionated\n- Example: \"Great design leadership means designers can make good decisions without needing me in the room. It means the systems, culture, and standards are strong enough that the team knows what 'good' looks like. My job is to build that, then get out of the way.\"\n---",
+    "category": "leadership",
+    "round": "hm",
+    "company": null,
+    "tags": [
+      "hm"
+    ]
+  },
+  {
+    "id": "24",
+    "text": "Do you have questions for me?",
+    "idealAnswer": "- Best questions for the hiring manager:\n1. \"What's the current state of design maturity here? What's working and what needs the most attention?\"\n2. \"How much strategic input would I have in product decisions?\"\n3. \"What does the relationship between design, product, and engineering look like today?\"\n4. \"If I nail this role in 12 months, what does that look like specifically?\"\n5. \"What's the biggest challenge the design team is facing right now?\"\n---",
+    "category": "general",
+    "round": "hm",
+    "company": null,
+    "tags": [
+      "hm"
+    ]
+  },
+  {
+    "id": "25",
+    "text": "Walk me through your approach to design system governance without creating bottlenecks.",
+    "idealAnswer": "- Framework: SCR + decision framework\n- Key answer points:\n1. Define what needs governance vs. what can be flexible (Anaconda example: core components governed, implementation patterns flexible)\n2. Show how you balanced consistency with team autonomy\n3. Specific governance models you've used: contribution tiers, review checkpoints, documentation standards\n4. How you measured whether governance was working (team satisfaction, handoff time, adoption rate)",
+    "category": "design-systems",
+    "round": "hm",
+    "company": null,
+    "tags": [
+      "hm"
+    ]
+  },
+  {
+    "id": "26",
+    "text": "How did you drive adoption of the design system across skeptical or resistant teams?",
+    "idealAnswer": "- Framework: SCR\n- Show you understand resistance comes from ownership anxiety, tooling changes, or unclear value\n- Your Anaconda strategy worked because:\n1. You positioned it as a time-saver, not a constraint\n2. You involved teams early in building it (not top-down launch)\n3. You had quick wins (first 10 components solved real pain points)\n4. You ran the Monthly Design Showcase to keep visibility high\n5. You measured and communicated progress constantly\n- End with the 85%+ adoption number as proof",
+    "category": "design-systems",
+    "round": "hm",
+    "company": null,
+    "tags": [
+      "hm"
+    ]
+  },
+  {
+    "id": "27",
+    "text": "What's your philosophy on the relationship between the design system team and product design teams?",
+    "idealAnswer": "- Time: 2–3 minutes\n- Your answer: \"The design system team exists to enable product teams, not constrain them. The line for me is: does this component or pattern exist in the system? If yes, teams use it. If no, the product team can design it, but they partner with DS to evaluate: is this a gap in our system? Should this become part of the system? This creates a healthy feedback loop where product teams improve the system, not bypass it.\"",
+    "category": "design-systems",
+    "round": "hm",
+    "company": null,
+    "tags": [
+      "hm"
+    ]
+  },
+  {
+    "id": "28",
+    "text": "How do you handle component requests that are highly specific to one product?",
+    "idealAnswer": "- Your answer: \"I assess whether it's truly one-off or if it signals a gap in the system. At Anaconda we had a rule: if 2+ teams ask for a variant, it becomes part of the system. If it's genuinely unique, we document it as a product-specific pattern and revisit in the next system release. This keeps the system lean while staying responsive.\"",
+    "category": "design-systems",
+    "round": "hm",
+    "company": null,
+    "tags": [
+      "hm"
+    ]
+  },
+  {
+    "id": "29",
+    "text": "How do you work with engineering on design system implementation?",
+    "idealAnswer": "- Framework: collaboration model\n- Key points:\n1. Do you pair with engineers on component building?\n2. How do you handle design-to-dev handoff? (you reduced this by ~40% — mention that)\n3. How do you keep design system in sync with code?\n4. Do you use design tokens, style dictionaries, or other tooling?\n- German engineering teams often expect strong technical understanding — emphasize how you bridge design and code",
+    "category": "design-systems",
+    "round": "hm",
+    "company": null,
+    "tags": [
+      "hm"
+    ]
+  },
+  {
+    "id": "30",
+    "text": "How do you build design influence at the executive level?",
+    "idealAnswer": "- Framework: specific example\n- Your answer: \"I speak the language of the business, not design. When I bring design insight to exec conversations, I frame it around user retention, competitive differentiation, or market expansion — not aesthetics or process. At Anaconda, I partnered with product leadership on feature prioritization twice using user research that changed the roadmap. That's how design gets a seat at the table.\"",
+    "category": "general",
+    "round": "hm",
+    "company": null,
+    "tags": [
+      "hm"
+    ]
+  },
+  {
+    "id": "31",
+    "text": "Tell me about a time you had to shift design direction significantly. How did you get the team aligned?",
+    "idealAnswer": "- Framework: SCR\n- Setup: The complication is that teams have invested in a direction, so shifting feels like failure\n- Your approach:\n1. Make the case clearly (why the change, what new data prompted it)\n2. Acknowledge the sunk work without defensiveness\n3. Involve team leads early in shaping the new direction\n4. Frame it as evolution, not reversal\n- Outcome: Team was aligned and the new direction was stronger",
+    "category": "team-building",
+    "round": "hm",
+    "company": null,
+    "tags": [
+      "hm"
+    ]
+  },
+  {
+    "id": "32",
+    "text": "How do you think about design maturity stages and where companies typically get stuck?",
+    "idealAnswer": "- Framework: Maturity model\n- Your answer shows you understand the journey:\n- **Stage 1:** Design as decoration (before design had org)\n- **Stage 2:** Design as execution (shipping features faster)\n- **Stage 3:** Design as strategy (shaping what gets built)\n- **Stage 4:** Design as culture (design thinking embedded everywhere)\n- Most companies get stuck at Stage 2/3 transition — this is where strong leadership matters",
+    "category": "general",
+    "round": "hm",
+    "company": null,
+    "tags": [
+      "hm"
+    ]
+  },
+  {
+    "id": "33",
+    "text": "What's the difference between a good design leader and a great one?",
+    "idealAnswer": "- Time: 1–2 minutes\n- Your answer: \"Good design leaders ship products. Great design leaders build the capability for others to ship great products. The shift is from being the best designer to building a system, culture, and team where good decisions happen without you in the room. It's about infrastructure, not heroics.\"\n---",
+    "category": "leadership",
+    "round": "hm",
+    "company": null,
+    "tags": [
+      "hm"
+    ]
+  },
+  {
+    "id": "34",
+    "text": "Tell us about yourself.",
+    "idealAnswer": "- Same structure as Round 1 but slightly more relaxed and human\n- Show personality here — this is a culture fit conversation\n---",
+    "category": "intro",
+    "round": "team",
+    "company": null,
+    "tags": [
+      "team"
+    ]
+  },
+  {
+    "id": "35",
+    "text": "Walk us through a project you're proud of — specifically how you led the team.",
+    "idealAnswer": "- Pick Anaconda Design System or Design Ops story\n- Focus on the collaboration angle: how you involved the team, how you made them better\n- Less about the outcome, more about the journey\n---",
+    "category": "team-building",
+    "round": "team",
+    "company": null,
+    "tags": [
+      "team"
+    ]
+  },
+  {
+    "id": "36",
+    "text": "How do you give feedback to designers?",
+    "idealAnswer": "- Your answer: \"I start with what they did well, then I address what could improve, then I show a concrete example of what great looks like. I explain the reasoning so they can apply it beyond this one situation.\"\n- Add: \"I prefer at-the-spot feedback, not quarterly reviews.\"\n---",
+    "category": "general",
+    "round": "team",
+    "company": null,
+    "tags": [
+      "team"
+    ]
+  },
+  {
+    "id": "37",
+    "text": "How do you receive feedback?",
+    "idealAnswer": "- Your answer: \"I see feedback as information, not criticism. I prefer direct and immediate feedback. I can be misunderstood sometimes, so I appreciate when people speak up quickly so I can clarify what I meant.\"\n---",
+    "category": "general",
+    "round": "team",
+    "company": null,
+    "tags": [
+      "team"
+    ]
+  },
+  {
+    "id": "38",
+    "text": "Tell me about a time you gave critical feedback to someone and it didn't land well.",
+    "idealAnswer": "- Framework: SCR\n- Show you adapted your approach\n- Show you stayed in relationship with that person after\n---",
+    "category": "intro",
+    "round": "team",
+    "company": null,
+    "tags": [
+      "team"
+    ]
+  },
+  {
+    "id": "39",
+    "text": "How do you run design reviews?",
+    "idealAnswer": "- Your answer: \"Collaborative critique, not judgment. The frame is always: does this solve the user problem? Is it consistent with the system? Are we considering edge cases? I encourage pushback and questions — that's how we make the work better.\"\n---",
+    "category": "general",
+    "round": "team",
+    "company": null,
+    "tags": [
+      "team"
+    ]
+  },
+  {
+    "id": "40",
+    "text": "What do you expect from designers on your team?",
+    "idealAnswer": "- Keep it to 3–4 clear things\n- Example: \"Ownership of their work. Curiosity. Willingness to collaborate. And commitment to quality — not perfection, but doing the work right.\"\n---",
+    "category": "team-building",
+    "round": "team",
+    "company": null,
+    "tags": [
+      "team"
+    ]
+  },
+  {
+    "id": "41",
+    "text": "How do you balance design quality with shipping speed?",
+    "idealAnswer": "- Your answer: \"Context decides. Some projects need speed — we use the design system and proven patterns. Some need craft depth — we slow down and invest. My job is to be clear with the team about which is which and help them understand the trade-offs.\"\n---",
+    "category": "general",
+    "round": "team",
+    "company": null,
+    "tags": [
+      "team"
+    ]
+  },
+  {
+    "id": "42",
+    "text": "Tell me about a time you learned something from a designer on your team.",
+    "idealAnswer": "- Have a specific story ready\n- Shows humility — you're not the all-knowing leader\n- Good signal that you create psychological safety\n---",
+    "category": "team-building",
+    "round": "team",
+    "company": null,
+    "tags": [
+      "team"
+    ]
+  },
+  {
+    "id": "43",
+    "text": "How do you handle conflict between designers or between design and another function?",
+    "idealAnswer": "- Framework: SCR\n- Your answer: \"I address conflict directly and privately first. I focus on the work, not the person. I try to understand what's actually causing the tension — usually it's unclear ownership or competing priorities, not personality. I clarify, align, and move forward.\"\n---",
+    "category": "general",
+    "round": "team",
+    "company": null,
+    "tags": [
+      "team"
+    ]
+  },
+  {
+    "id": "44",
+    "text": "How do you develop designers and help them grow?",
+    "idealAnswer": "- Give specific tactics, not philosophy\n- Your example: Monthly design showcases, theme-based 1:1s, targeted skill workshops, pairing on hard problems, structured feedback loops\n- Mention the designer you coached from craft gaps to Design Ops Manager\n---",
+    "category": "general",
+    "round": "team",
+    "company": null,
+    "tags": [
+      "team"
+    ]
+  },
+  {
+    "id": "45",
+    "text": "Do you have questions for us?",
+    "idealAnswer": "- Best questions for the team:\n1. \"What's the biggest challenge the design team is facing right now?\"\n2. \"What do you love about working here? What's the hardest part?\"\n3. \"What would you want your new leader to prioritize in the first 90 days?\"\n4. \"How would you describe the design culture here?\"\n---",
+    "category": "general",
+    "round": "team",
+    "company": null,
+    "tags": [
+      "team"
+    ]
+  },
+  {
+    "id": "46",
+    "text": "What's the relationship between the design system team and product design? Do you ever feel tension there?",
+    "idealAnswer": "- This is how you surface real cultural dynamics\n- Listen for: \"DS team feels disconnected,\" \"hard to get design system updates prioritized,\" \"product teams feel constrained\"\n- Your response signals how you'd improve dynamics\n- German companies value directness — expect honest answers",
+    "category": "design-systems",
+    "round": "team",
+    "company": null,
+    "tags": [
+      "team"
+    ]
+  },
+  {
+    "id": "47",
+    "text": "Have you contributed to the design system before? What was that experience like?",
+    "idealAnswer": "- Answers reveal whether the DS is actually a partnership or top-down\n- Best answer you can hear: \"Yes, I contributed a component and it was easy. They listened to feedback.\"\n- If they haven't: \"Why not?\" — get at the real barriers",
+    "category": "design-systems",
+    "round": "team",
+    "company": null,
+    "tags": [
+      "team"
+    ]
+  },
+  {
+    "id": "48",
+    "text": "How would you expect your manager (the director/leader) to support you in your role?",
+    "idealAnswer": "- Answers reveal what the team needs: clarity, protection from chaos, growth opportunities, autonomy, feedback\n- Your response should affirm the good things they say they need\n- Shows you listen and value their input",
+    "category": "team-building",
+    "round": "team",
+    "company": null,
+    "tags": [
+      "team"
+    ]
+  },
+  {
+    "id": "49",
+    "text": "Tell me about the last significant change the design team went through. How was that handled?",
+    "idealAnswer": "- Reveals team maturity and trust in leadership\n- If answer is \"poorly,\" you have context for your approach to change management\n- If answer is \"well,\" you understand the cultural foundation you're building on",
+    "category": "team-building",
+    "round": "team",
+    "company": null,
+    "tags": [
+      "team"
+    ]
+  },
+  {
+    "id": "50",
+    "text": "What would need to change in how design works here for the team to be excited about the future?",
+    "idealAnswer": "- This is a Director-level question that shows you're thinking about culture\n- Answers might touch: strategy clarity, autonomy, career paths, tool investment, hiring\n- Shows the team you're genuinely interested in their future\n---",
+    "category": "team-building",
+    "round": "team",
+    "company": null,
+    "tags": [
+      "team"
+    ]
+  },
+  {
+    "id": "51",
+    "text": "Tell me about yourself.",
+    "idealAnswer": "- Same as before but calibrate upward — less tactical, more strategic\n- Lead with vision and impact, not tasks and tools\n---",
+    "category": "intro",
+    "round": "executive",
+    "company": null,
+    "tags": [
+      "executive"
+    ]
+  },
+  {
+    "id": "52",
+    "text": "What's your vision for design at a company like ours?",
+    "idealAnswer": "- Framework: Golden Circle\n- Don't give a generic answer — do your research before this round\n- Example: \"I believe design should operate as a strategic function, not a service. At [this company], given [what you know about them], I'd focus on [specific area: design system, design ops, product strategy, culture shift].\"\n- Back it up with what you've done that proves you can execute that vision\n---",
+    "category": "leadership",
+    "round": "executive",
+    "company": null,
+    "tags": [
+      "executive"
+    ]
+  },
+  {
+    "id": "53",
+    "text": "How do you build the case for design investment to executive leadership?",
+    "idealAnswer": "- Your answer: \"I translate design into the language of the business. For engineers I talk about velocity and reduced rework. For product I talk about retention and adoption. For finance I talk about cost saved. For the CEO I talk about competitive position and company narrative.\"\n- Give a specific example where you successfully made this case\n---",
+    "category": "leadership",
+    "round": "executive",
+    "company": null,
+    "tags": [
+      "executive"
+    ]
+  },
+  {
+    "id": "54",
+    "text": "How do you approach aligning design strategy with company OKRs?",
+    "idealAnswer": "- Your answer: \"Design strategy should ladder directly into business goals. At Anaconda I partnered with product and engineering in quarterly PI planning to align design OKRs with company priorities. Design had representation in every major roadmap conversation.\"\n- Specific example of a design OKR that connected to a business outcome\n---",
+    "category": "leadership",
+    "round": "executive",
+    "company": null,
+    "tags": [
+      "executive"
+    ]
+  },
+  {
+    "id": "55",
+    "text": "What's the biggest mistake you've made as a design leader? What did you learn?",
+    "idealAnswer": "- Be genuine — don't pick a fake weakness\n- Show the learning clearly\n- Example format: \"In [context], I [what happened]. I learned that [lesson]. Since then I [what changed in your approach].\"\n---",
+    "category": "leadership",
+    "round": "executive",
+    "company": null,
+    "tags": [
+      "executive"
+    ]
+  },
+  {
+    "id": "56",
+    "text": "How do you handle a situation where you disagree with the CEO or CPO on a design direction?",
+    "idealAnswer": "- Your answer: \"I make my case once, clearly, with data and reasoning. I explain the user and business risk of the alternative direction. If the decision still goes the other way, I commit and execute fully — I don't undermine the decision. I revisit it only if I have new evidence.\"\n- Show you can push back with respect and commit with integrity\n---",
+    "category": "general",
+    "round": "executive",
+    "company": null,
+    "tags": [
+      "executive"
+    ]
+  },
+  {
+    "id": "57",
+    "text": "What kind of design culture do you build?",
+    "idealAnswer": "- Be specific and opinionated — not \"collaborative and inclusive\"\n- Your answer: \"I build cultures where designers feel safe to take risks, where feedback flows both ways, where decisions are explained not just handed down, and where the team knows what 'great' looks like. Practically: regular showcases, transparent goal-setting, and a levelling framework everyone can see and use.\"\n---",
+    "category": "general",
+    "round": "executive",
+    "company": null,
+    "tags": [
+      "executive"
+    ]
+  },
+  {
+    "id": "58",
+    "text": "How do you think about AI's impact on design and design teams?",
+    "idealAnswer": "- This is a 2025–2026 hot topic — have a real answer\n- Your answer: \"AI is changing what designers spend time on, not whether designers are needed. At Anaconda I led AI transformation initiatives — AI-assisted workflows for research synthesis, gap analysis, content generation, and design system maintenance. The opportunity is to use AI to remove the repetitive work so designers can focus on judgment and strategy. The risk is using AI as a shortcut that bypasses the thinking. My job as a leader is to help the team understand that distinction.\"\n---",
+    "category": "team-building",
+    "round": "executive",
+    "company": null,
+    "tags": [
+      "executive"
+    ]
+  },
+  {
+    "id": "59",
+    "text": "Where do you want to be in 5 years?",
+    "idealAnswer": "- Be honest and calibrated to this company's scale\n- Your answer: \"I want to be a CDO or VP Design at a company I genuinely believe in — building a design function that's a real competitive advantage, not just a delivery team. This role is a step toward that. I want to prove what design can do at [this company's] scale and build something that outlasts my time here.\"\n---",
+    "category": "general",
+    "round": "executive",
+    "company": null,
+    "tags": [
+      "executive"
+    ]
+  },
+  {
+    "id": "60",
+    "text": "Why should we choose you over other candidates?",
+    "idealAnswer": "- Time: 1 minute\n- Don't be arrogant, but don't be humble either\n- Your answer: \"Three things. First, I've scaled design orgs from zero — I know what works at each stage and what breaks. Second, I've built systems and infrastructure that create leverage across teams, not just output. Third, I believe design exists to solve problems for users AND the business at the same time. I'm looking for a company where all three of those matter, and from what I've seen, this is that company.\"\n---",
+    "category": "general",
+    "round": "executive",
+    "company": null,
+    "tags": [
+      "executive"
+    ]
+  },
+  {
+    "id": "61",
+    "text": "Do you have any final questions?",
+    "idealAnswer": "- Best questions for executives:\n1. \"What does design need to accomplish in the next 12 months for you to consider it a success?\"\n2. \"What's your personal philosophy on the role of design in the business?\"\n3. \"What would you say is the biggest challenge this company faces in the next 2 years, and where does design fit in solving it?\"\n4. \"What made the best design leader you've worked with exceptional?\"\n---",
+    "category": "general",
+    "round": "executive",
+    "company": null,
+    "tags": [
+      "executive"
+    ]
+  },
+  {
+    "id": "62",
+    "text": "How do you see the design system supporting the company's product roadmap? Where should it be in 2 years?",
+    "idealAnswer": "- This signals whether the exec sees DS as a cost center or strategic asset\n- Your answer: \"In 2 years, 95%+ of new features should be shipped using the system, reducing design-to-dev handoff by 50%+. The system should have 100+ components with clear documentation and strong open-source community engagement. And critically, the system should have teams actively contributing back — not just consuming.\"",
+    "category": "design-systems",
+    "round": "executive",
+    "company": null,
+    "tags": [
+      "executive"
+    ]
+  },
+  {
+    "id": "63",
+    "text": "What's the business case for design system investment in our org?",
+    "idealAnswer": "- Frame it in business terms, not design terms\n- Math: If handoff time reduced by 40%, that's [engineers saved] per sprint = [cost saved] per year\n- If adoption at 85%, that's [products shipped] faster = [time-to-market] advantage\n- Deutsche companies want ROI clarity",
+    "category": "design-systems",
+    "round": "executive",
+    "company": null,
+    "tags": [
+      "executive"
+    ]
+  },
+  {
+    "id": "64",
+    "text": "How do you think about open-source vs. internal-only for the design system?",
+    "idealAnswer": "- Shows you think beyond internal impact\n- Your answer: \"It depends on the company's business. For B2B, an open-source system can be a competitive advantage if competitors are using it too (shared baseline, stronger ecosystem). For B2C, it might stay internal. At Anaconda, we considered open-sourcing and decided it should stay internal because it encodes our product decisions. But we publish case studies and frameworks for the community.\"",
+    "category": "design-systems",
+    "round": "executive",
+    "company": null,
+    "tags": [
+      "executive"
+    ]
+  },
+  {
+    "id": "65",
+    "text": "How do you approach design maturity assessment? What's the roadmap for getting from where we are to where we need to be?",
+    "idealAnswer": "- This is testing whether you can assess an org and create a roadmap\n- Structure: current state → gaps → 12-month priorities → 24-month vision\n- Shows you think in phases, not just \"fix everything\"",
+    "category": "general",
+    "round": "executive",
+    "company": null,
+    "tags": [
+      "executive"
+    ]
+  },
+  {
+    "id": "66",
+    "text": "How do you balance design excellence with business speed? When do you push back on timelines?",
+    "idealAnswer": "- Executive variation of earlier question\n- Your answer: \"Great design is a business advantage, not a nice-to-have. Some projects need speed — we use the design system and proven patterns to deliver fast. Some need craft depth because they're differentiated in the market — we invest there. My job is to be clear with the product and engineering teams about which is which, and to protect the time we need for the craft projects.\"",
+    "category": "general",
+    "round": "executive",
+    "company": null,
+    "tags": [
+      "executive"
+    ]
+  },
+  {
+    "id": "67",
+    "text": "What does the design org look like in 3 years if all your plans succeed?",
+    "idealAnswer": "- Structure your answer:\n1. Team size and structure\n2. Strategic initiatives that will be mature\n3. Organizational impact (how design influences business)\n4. Culture you've built\n5. Reputation in the market",
+    "category": "general",
+    "round": "executive",
+    "company": null,
+    "tags": [
+      "executive"
+    ]
+  },
+  {
+    "id": "68",
+    "text": "How do you stay current with design trends and leadership thinking? What influences your approach?",
+    "idealAnswer": "- German companies value continuous learning and intellectual rigor\n- Your answer: \"I read broadly — design writing, business writing, psychology. I follow design leaders who are thinking at scale [mention 2–3 names/sources]. I attend conferences and talk to peers in leadership. But mostly I learn from my team and from the work itself — every project teaches you something if you're paying attention.\"",
+    "category": "leadership",
+    "round": "executive",
+    "company": null,
+    "tags": [
+      "executive"
+    ]
+  },
+  {
+    "id": "69",
+    "text": "What keeps you up at night as a design leader?",
+    "idealAnswer": "- Time: 1–2 minutes\n- Your answer shows self-awareness and real leadership thinking\n- Example: \"Hiring and retaining strong designers in a competitive market. Making sure we're solving the right problems and not just shipping features. Balancing individual growth with organizational needs. Making sure I'm not the bottleneck.\"",
+    "category": "leadership",
+    "round": "executive",
+    "company": null,
+    "tags": [
+      "executive"
+    ]
+  },
+  {
+    "id": "70",
+    "text": "What would you do in the first 100 days that's different from your predecessor (if there was one) or different from the current approach?",
+    "idealAnswer": "- Shows you're thoughtful about change, not just revolutionary\n- Structure:\n1. What's working and what you'd keep\n2. What needs immediate attention (probably based on your research)\n3. What's a longer-term evolution\n- Don't criticize the previous leader — \"I'd build on X, and I'd shift our focus to Y because of [new context]\"\n---",
+    "category": "general",
+    "round": "executive",
+    "company": null,
+    "tags": [
+      "executive"
+    ]
+  },
+  {
+    "id": "71",
+    "text": "When you started at Anaconda in Aug 2022, what was the state of the design organization?\n\nConsider: How many designers? What was their structure/organization? | What problems or gaps did you identify? | What was leadership asking you to solve?",
+    "idealAnswer": "See your portfolio notes — ANACONDA — The Context & Challenge",
+    "category": "general",
+    "round": "hm",
+    "company": "anaconda",
+    "tags": [
+      "anaconda",
+      "portfolio"
+    ]
+  },
+  {
+    "id": "72",
+    "text": "What was the company's situation at that time?\n\nConsider: What stage was Anaconda in? (You mentioned Series C and unicorn expansion) | What were the business priorities? | How did design fit into the business strategy?",
+    "idealAnswer": "See your portfolio notes — ANACONDA — The Context & Challenge",
+    "category": "general",
+    "round": "hm",
+    "company": "anaconda",
+    "tags": [
+      "anaconda",
+      "portfolio"
+    ]
+  },
+  {
+    "id": "73",
+    "text": "What were the biggest challenges you inherited?\n\nConsider: Design operations challenges? | Product/design alignment issues? | Design system or consistency issues? | Team morale or capability gaps?",
+    "idealAnswer": "See your portfolio notes — ANACONDA — The Context & Challenge",
+    "category": "general",
+    "round": "hm",
+    "company": "anaconda",
+    "tags": [
+      "anaconda",
+      "portfolio"
+    ]
+  },
+  {
+    "id": "74",
+    "text": "What was your vision for the design organization when you arrived?\n\nConsider: Where did you want to take design? | How would design become a competitive advantage? | What did success look like to you in year 1? Year 2?",
+    "idealAnswer": "See your portfolio notes — ANACONDA — Your Vision & Approach",
+    "category": "leadership",
+    "round": "hm",
+    "company": "anaconda",
+    "tags": [
+      "anaconda",
+      "portfolio"
+    ]
+  },
+  {
+    "id": "75",
+    "text": "How did you approach scaling the team from 4 to 16+ designers?\n\nConsider: What was your hiring philosophy? | What kind of designers were you looking for? | How did you structure the team as it grew? (What roles, what hierarchy?) | How did you onboard new people effectively?",
+    "idealAnswer": "See your portfolio notes — ANACONDA — Your Vision & Approach",
+    "category": "team-building",
+    "round": "hm",
+    "company": "anaconda",
+    "tags": [
+      "anaconda",
+      "portfolio"
+    ]
+  },
+  {
+    "id": "76",
+    "text": "How did you establish mentorship and development programs?\n\nConsider: What was your approach to growing designers? | How did you identify and nurture future leaders? | What feedback systems did you put in place?",
+    "idealAnswer": "See your portfolio notes — ANACONDA — Your Vision & Approach",
+    "category": "general",
+    "round": "hm",
+    "company": "anaconda",
+    "tags": [
+      "anaconda",
+      "portfolio"
+    ]
+  },
+  {
+    "id": "77",
+    "text": "What was your philosophy on Design Operations and Governance?\n\nConsider: What governance models did you establish? | How did you define success metrics for the design team? | What processes or frameworks did you implement?",
+    "idealAnswer": "See your portfolio notes — ANACONDA — Your Vision & Approach",
+    "category": "general",
+    "round": "hm",
+    "company": "anaconda",
+    "tags": [
+      "anaconda",
+      "portfolio"
+    ]
+  },
+  {
+    "id": "78",
+    "text": "Walk me through the Design System project from start to finish.\n\nConsider: What was the problem that required a design system? (Why was it needed?) | What did you set out to build? | How did you position it to the organization? | What was your strategy for adoption?",
+    "idealAnswer": "See your portfolio notes — ANACONDA — Design System Launch (The Major Achievement)",
+    "category": "design-systems",
+    "round": "hm",
+    "company": "anaconda",
+    "tags": [
+      "anaconda",
+      "portfolio"
+    ]
+  },
+  {
+    "id": "79",
+    "text": "Specific questions about the Design System:\n\nConsider: What were the key components/patterns you included? | What tools/platforms did you use? (Figma, Storybook, etc.) | How many designers/developers contributed to it? | How long did it take to launch? | What was the rollout strategy?",
+    "idealAnswer": "See your portfolio notes — ANACONDA — Design System Launch (The Major Achievement)",
+    "category": "design-systems",
+    "round": "hm",
+    "company": "anaconda",
+    "tags": [
+      "anaconda",
+      "portfolio"
+    ]
+  },
+  {
+    "id": "80",
+    "text": "Design System Adoption & Impact:\n\nConsider: You mentioned 85%+ adoption—how did you achieve this? | What does that 85% adoption mean? (Teams using it? Components? Coverage?) | How did you track adoption? What metrics did you use? | What was the resistance you faced and how did you overcome it?",
+    "idealAnswer": "See your portfolio notes — ANACONDA — Design System Launch (The Major Achievement)",
+    "category": "design-systems",
+    "round": "hm",
+    "company": "anaconda",
+    "tags": [
+      "anaconda",
+      "portfolio"
+    ]
+  },
+  {
+    "id": "81",
+    "text": "Design System Metrics & Business Impact:\n\nConsider: You mentioned \"reduced duplicate UI patterns by 77%\"—how did you measure this? | You mentioned \"improved delivery velocity by 35%\"—how did you quantify this? | What other metrics tracked the system's success? | How did this impact the product teams' ability to ship faster? | Did it impact developer efficiency? How?",
+    "idealAnswer": "See your portfolio notes — ANACONDA — Design System Launch (The Major Achievement)",
+    "category": "design-systems",
+    "round": "hm",
+    "company": "anaconda",
+    "tags": [
+      "anaconda",
+      "portfolio"
+    ]
+  },
+  {
+    "id": "82",
+    "text": "Your personal role in the Design System:\n\nConsider: What was your specific contribution beyond just initiating it? | What decisions did you make that were critical to its success? | How did you communicate the vision to different stakeholders? | What was your approach to maintaining it and evolving it?",
+    "idealAnswer": "See your portfolio notes — ANACONDA — Design System Launch (The Major Achievement)",
+    "category": "design-systems",
+    "round": "hm",
+    "company": "anaconda",
+    "tags": [
+      "anaconda",
+      "portfolio"
+    ]
+  },
+  {
+    "id": "83",
+    "text": "Tell me about the AI transformation initiatives you led.\n\nConsider: What was the business context for AI at Anaconda? | What specific AI-enabled features/workflows were you working on? | What was the design team's role in the AI transformation?",
+    "idealAnswer": "See your portfolio notes — ANACONDA — AI Transformation Initiative",
+    "category": "ai",
+    "round": "hm",
+    "company": "anaconda",
+    "tags": [
+      "anaconda",
+      "portfolio"
+    ]
+  },
+  {
+    "id": "84",
+    "text": "AI-Assisted Workflows - What did you build?\n\nConsider: What specific AI-assisted workflows did you design? | What was the user problem these solved? | How did you approach designing for AI (uncertainty, hallucinations, etc.)?",
+    "idealAnswer": "See your portfolio notes — ANACONDA — AI Transformation Initiative",
+    "category": "general",
+    "round": "hm",
+    "company": "anaconda",
+    "tags": [
+      "anaconda",
+      "portfolio"
+    ]
+  },
+  {
+    "id": "85",
+    "text": "AI Design Strategy:\n\nConsider: How did you position design for AI to the organization? | What frameworks or principles did you establish for AI design? | How did you educate the team on AI-first design thinking? | What was your approach to research and testing AI-enabled features?",
+    "idealAnswer": "See your portfolio notes — ANACONDA — AI Transformation Initiative",
+    "category": "leadership",
+    "round": "hm",
+    "company": "anaconda",
+    "tags": [
+      "anaconda",
+      "portfolio"
+    ]
+  },
+  {
+    "id": "86",
+    "text": "Impact & Learnings:\n\nConsider: What was the business impact of your AI work? | What did you learn about designing for AI? | What would you do differently? | How did this position the product for the future?",
+    "idealAnswer": "See your portfolio notes — ANACONDA — AI Transformation Initiative",
+    "category": "general",
+    "round": "hm",
+    "company": "anaconda",
+    "tags": [
+      "anaconda",
+      "portfolio"
+    ]
+  },
+  {
+    "id": "87",
+    "text": "Tell me about your leadership approach at Anaconda.\n\nConsider: How did you build a high-performing design culture? | What values did you instill in the team? | How did you make people feel heard and included in decisions? | How did you handle conflict or disagreement?",
+    "idealAnswer": "See your portfolio notes — ANACONDA — Leadership & Team Building",
+    "category": "leadership",
+    "round": "hm",
+    "company": "anaconda",
+    "tags": [
+      "anaconda",
+      "portfolio"
+    ]
+  },
+  {
+    "id": "88",
+    "text": "Cross-functional Leadership:\n\nConsider: How did you partner with Product, Engineering, and other functions? | How did you align design with product roadmaps? | Give an example of how you influenced a major product decision. | How did you communicate design strategy to non-design executives?",
+    "idealAnswer": "See your portfolio notes — ANACONDA — Leadership & Team Building",
+    "category": "leadership",
+    "round": "hm",
+    "company": "anaconda",
+    "tags": [
+      "anaconda",
+      "portfolio"
+    ]
+  },
+  {
+    "id": "89",
+    "text": "Specific Leadership Wins:\n\nConsider: Tell me about a time you had to make a hard decision as a leader. | Tell me about a designer you mentored who grew significantly. | Tell me about a time you had to push back against the business and what happened. | Tell me about a time you led with conviction despite skepticism.",
+    "idealAnswer": "See your portfolio notes — ANACONDA — Leadership & Team Building",
+    "category": "leadership",
+    "round": "hm",
+    "company": "anaconda",
+    "tags": [
+      "anaconda",
+      "portfolio"
+    ]
+  },
+  {
+    "id": "90",
+    "text": "Team Metrics & Outcomes:\n\nConsider: What was team retention like? (Turnover rate?) | How did you measure team satisfaction/morale? | Did people get promoted from your team? How many? To what? | How would your team describe working for you?",
+    "idealAnswer": "See your portfolio notes — ANACONDA — Leadership & Team Building",
+    "category": "team-building",
+    "round": "hm",
+    "company": "anaconda",
+    "tags": [
+      "anaconda",
+      "portfolio"
+    ]
+  },
+  {
+    "id": "91",
+    "text": "What was the overall impact of your time at Anaconda?\n\nConsider: If you had to point to ONE thing you're most proud of, what would it be? | How did the design organization change because of your leadership? | What did you leave behind that will outlast you? | How did you help the company?",
+    "idealAnswer": "See your portfolio notes — ANACONDA — Overall Impact & Legacy",
+    "category": "general",
+    "round": "hm",
+    "company": "anaconda",
+    "tags": [
+      "anaconda",
+      "portfolio"
+    ]
+  },
+  {
+    "id": "92",
+    "text": "Why did you leave Anaconda? (The Acquisition/Layoff Context)\n\nConsider: Can you explain the Outerbounds acquisition and its impact? | What led to the layoff decision? | How did you handle that with your team? | What did you learn from that experience?",
+    "idealAnswer": "See your portfolio notes — ANACONDA — Overall Impact & Legacy",
+    "category": "general",
+    "round": "hm",
+    "company": "anaconda",
+    "tags": [
+      "anaconda",
+      "portfolio"
+    ]
+  },
+  {
+    "id": "93",
+    "text": "Why did you take on the Digitas role while at Anaconda?\n\nConsider: Was it consulting work on the side? | What was the structure of this engagement? | How much time did you dedicate to it?",
+    "idealAnswer": "See your portfolio notes — DIGITAS — The Context & Challenge",
+    "category": "general",
+    "round": "hm",
+    "company": "digitas",
+    "tags": [
+      "digitas",
+      "portfolio"
+    ]
+  },
+  {
+    "id": "94",
+    "text": "What was the BRJ project about?\n\nConsider: What is BRJ? (Saudi Arabia's largest employment platform) | What was its current state when you started? | What were the main problems it was facing? | Who was the user base?",
+    "idealAnswer": "See your portfolio notes — DIGITAS — The Context & Challenge",
+    "category": "general",
+    "round": "hm",
+    "company": "digitas",
+    "tags": [
+      "digitas",
+      "portfolio"
+    ]
+  },
+  {
+    "id": "95",
+    "text": "What was the scope of the redesign?\n\nConsider: Was it a full redesign or focused on specific areas? | What were the business goals for the redesign? | What was the timeline? | What was the team structure?",
+    "idealAnswer": "See your portfolio notes — DIGITAS — The Context & Challenge",
+    "category": "general",
+    "round": "hm",
+    "company": "digitas",
+    "tags": [
+      "digitas",
+      "portfolio"
+    ]
+  },
+  {
+    "id": "96",
+    "text": "You led a team of 6 designers on this project. Tell me about them.\n\nConsider: What was the seniority mix? (Junior, mid, senior?) | What roles did they play? | How did you organize the team? | What was the dynamic like?",
+    "idealAnswer": "See your portfolio notes — DIGITAS — Your Leadership & Approach",
+    "category": "team-building",
+    "round": "hm",
+    "company": "digitas",
+    "tags": [
+      "digitas",
+      "portfolio"
+    ]
+  },
+  {
+    "id": "97",
+    "text": "How did you approach leading discovery and strategy?\n\nConsider: What discovery did you conduct? | How did you involve the team? | What were the key insights you uncovered? | How did you use research to drive the redesign direction?",
+    "idealAnswer": "See your portfolio notes — DIGITAS — Your Leadership & Approach",
+    "category": "leadership",
+    "round": "hm",
+    "company": "digitas",
+    "tags": [
+      "digitas",
+      "portfolio"
+    ]
+  },
+  {
+    "id": "98",
+    "text": "Your Design System work at Digitas:\n\nConsider: You mentioned creating a Design System for BRJ. | What was its scope? | How did you build it while also delivering the redesign? | What was the reusable patterns you established? | How did you hand it off to the client?",
+    "idealAnswer": "See your portfolio notes — DIGITAS — Your Leadership & Approach",
+    "category": "design-systems",
+    "round": "hm",
+    "company": "digitas",
+    "tags": [
+      "digitas",
+      "portfolio"
+    ]
+  },
+  {
+    "id": "99",
+    "text": "What was the outcome of the BRJ redesign?\n\nConsider: What did you ship? | What metrics improved? (Adoption, engagement, conversion, etc.) | What feedback did you get from users? | What did the client say about the work?",
+    "idealAnswer": "See your portfolio notes — DIGITAS — Project Outcomes & Impact",
+    "category": "general",
+    "round": "hm",
+    "company": "digitas",
+    "tags": [
+      "digitas",
+      "portfolio"
+    ]
+  },
+  {
+    "id": "100",
+    "text": "What was your proudest moment on this project?\n\nConsider: What went really well? | What was a challenge you overcame? | How did the team respond? | What did you learn?",
+    "idealAnswer": "See your portfolio notes — DIGITAS — Project Outcomes & Impact",
+    "category": "general",
+    "round": "hm",
+    "company": "digitas",
+    "tags": [
+      "digitas",
+      "portfolio"
+    ]
+  },
+  {
+    "id": "101",
+    "text": "What would you do differently on a similar project?\n\nConsider: What worked well? | What would you change? | What did you learn about working with external clients?",
+    "idealAnswer": "See your portfolio notes — DIGITAS — Project Outcomes & Impact",
+    "category": "general",
+    "round": "hm",
+    "company": "digitas",
+    "tags": [
+      "digitas",
+      "portfolio"
+    ]
+  },
+  {
+    "id": "102",
+    "text": "What was your unique contribution to BRJ?\n\nConsider: What would NOT have happened without you? | What decision did you make that had outsized impact? | How did you lead the team differently than someone else might have? | What was your unique perspective or approach?",
+    "idealAnswer": "See your portfolio notes — DIGITAS — Unique Contributions",
+    "category": "general",
+    "round": "hm",
+    "company": "digitas",
+    "tags": [
+      "digitas",
+      "portfolio"
+    ]
+  },
+  {
+    "id": "103",
+    "text": "Why was this a good parallel engagement while at Anaconda?\n\nConsider: How did it complement your work at Anaconda? | What did you learn from it? | How did it inform your thinking about design leadership?",
+    "idealAnswer": "See your portfolio notes — DIGITAS — Unique Contributions",
+    "category": "general",
+    "round": "hm",
+    "company": "digitas",
+    "tags": [
+      "digitas",
+      "portfolio"
+    ]
+  },
+  {
+    "id": "104",
+    "text": "What is your personal leadership brand?\n\nConsider: What are you known for? | What do you want to be known for? | What principles guide your leadership? | What legacy are you building?",
+    "idealAnswer": "See your portfolio notes — DIGITAS — Unique Contributions",
+    "category": "leadership",
+    "round": "hm",
+    "company": "digitas",
+    "tags": [
+      "digitas",
+      "portfolio"
+    ]
+  },
+  {
+    "id": "105",
+    "text": "If you could only tell one story about your design leadership, what would it be?\n\nConsider: What moment or project best captures who you are as a leader? | Why does this story matter? | What does it say about your values?",
+    "idealAnswer": "See your portfolio notes — DIGITAS — Unique Contributions",
+    "category": "leadership",
+    "round": "hm",
+    "company": "digitas",
+    "tags": [
+      "digitas",
+      "portfolio"
+    ]
+  },
+  {
+    "id": "106",
+    "text": "What's your unique perspective on design leadership?\n\nConsider: What do you believe about how design should operate in organizations? | How is your approach different from other design leaders? | What have you learned that you'd want to share with others?",
+    "idealAnswer": "See your portfolio notes — DIGITAS — Unique Contributions",
+    "category": "leadership",
+    "round": "hm",
+    "company": "digitas",
+    "tags": [
+      "digitas",
+      "portfolio"
+    ]
+  },
+  {
+    "id": "107",
+    "text": "What was the biggest leadership lesson you learned from Anaconda and Digitas?\n\nConsider: What humbled you? | What surprised you? | How did it change your approach? | How will it inform your next role?",
+    "idealAnswer": "See your portfolio notes — DIGITAS — Unique Contributions",
+    "category": "leadership",
+    "round": "hm",
+    "company": "digitas",
+    "tags": [
+      "digitas",
+      "portfolio"
+    ]
+  },
+  {
+    "id": "108",
+    "text": "Why are you ready for a CDO/Director role?\n\nConsider: What have you proven? | What are you excited to do next? | What impact do you want to have? | What's your vision for design at your next company?",
+    "idealAnswer": "See your portfolio notes — DIGITAS — Unique Contributions",
+    "category": "leadership",
+    "round": "hm",
+    "company": "digitas",
+    "tags": [
+      "digitas",
+      "portfolio"
+    ]
+  },
+  {
+    "id": "109",
+    "text": "Synthesize them into compelling stories",
+    "idealAnswer": "See your portfolio notes — DIGITAS — Unique Contributions",
+    "category": "general",
+    "round": "hm",
+    "company": "digitas",
+    "tags": [
+      "digitas",
+      "portfolio"
+    ]
+  },
+  {
+    "id": "110",
+    "text": "Create a PowerPoint portfolio presentation",
+    "idealAnswer": "See your portfolio notes — DIGITAS — Unique Contributions",
+    "category": "general",
+    "round": "hm",
+    "company": "digitas",
+    "tags": [
+      "digitas",
+      "portfolio"
+    ]
+  },
+  {
+    "id": "111",
+    "text": "Help you practice telling these stories",
+    "idealAnswer": "See your portfolio notes — DIGITAS — Unique Contributions",
+    "category": "general",
+    "round": "hm",
+    "company": "digitas",
+    "tags": [
+      "digitas",
+      "portfolio"
+    ]
+  },
+  {
+    "id": "112",
+    "text": "Refine the narrative for impact",
+    "idealAnswer": "See your portfolio notes — DIGITAS — Unique Contributions",
+    "category": "general",
+    "round": "hm",
+    "company": "digitas",
+    "tags": [
+      "digitas",
+      "portfolio"
+    ]
+  }
+]
