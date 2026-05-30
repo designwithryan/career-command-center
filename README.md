@@ -1,36 +1,30 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Career Command Center
 
-## Getting Started
+Ryan's personal job search platform. Three modules:
+1. **Interview Prep** — daily voice practice with AI coaching
+2. **Job Board** — daily discovery + AI-customized CV & cover letters
+3. **Pipeline Tracker** — Kanban from discovery to offer, Gmail-integrated
 
-First, run the development server:
+## Run Locally
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npx prisma migrate dev
+npm run seed       # imports 112 questions from your markdown files
+npm run dev        # http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Copy `.env.example` to `.env` and fill in your API keys.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Deploy to Vercel (one-time setup)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+1. Go to [vercel.com/new](https://vercel.com/new)
+2. Import the `career-command-center` repo from GitHub
+3. Add environment variables:
+   - `DATABASE_URL` — Neon Postgres connection string (free at [neon.tech](https://neon.tech))
+   - `ANTHROPIC_API_KEY` — your Claude API key
+4. Click Deploy — all future pushes to `main` auto-deploy
 
-## Learn More
+## Full spec & user stories
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+`/Users/ryan-mac/.claude/plans/i-ve-created-a-portfolio-generic-hinton.md`
