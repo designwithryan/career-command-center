@@ -1,0 +1,106 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../lib/generated/prisma"
+}
+
+datasource db {
+  provider = "sqlite"
+}
+
+model Question {
+  id          String      @id @default(cuid())
+  text        String
+  idealAnswer String
+  category    String
+  round       String
+  company     String?
+  tags        String      @default("[]")
+  recordings  Recording[]
+  createdAt   DateTime    @default(now())
+}
+
+model Recording {
+  id          String   @id @default(cuid())
+  questionId  String
+  question    Question @relation(fields: [questionId], references: [id])
+  audioUrl    String   @default("")
+  transcript  String
+  aiFeedback  String
+  targetRole  String   @default("Director of Design")
+  createdAt   DateTime @default(now())
+}
+
+model JobListing {
+  id           String       @id @default(cuid())
+  title        String
+  company      String
+  location     String
+  description  String
+  source       String
+  sourceUrl    String
+  matchScore   Int?
+  status       String       @default("new")
+  discoveredAt DateTime     @default(now())
+  application  Application?
+}
+
+model CompanyBrief {
+  id                String      @id @default(cuid())
+  applicationId     String      @unique
+  application       Application @relation(fields: [applicationId], references: [id])
+  overview          String
+  industry          String
+  financialHealth   String
+  designCulture     String
+  productRoadmap    String
+  employeeSentiment String
+  missionVision     String
+  resonanceScore    String
+  sources           String      @default("[]")
+  generatedAt       DateTime    @default(now())
+}
+
+model Application {
+  id              String           @id @default(cuid())
+  jobId           String           @unique
+  job             JobListing       @relation(fields: [jobId], references: [id])
+  status          String           @default("preparing")
+  appliedAt       DateTime?
+  customCVUrl     String?
+  coverLetter     String?
+  companyBrief    CompanyBrief?
+  emails          Email[]
+  rounds          InterviewRound[]
+  rejectionStage  String?
+  rejectionReason String?
+  withdrawReason  String?
+  notes           String?
+  createdAt       DateTime         @default(now())
+}
+
+model InterviewRound {
+  id            String      @id @default(cuid())
+  applicationId String
+  application   Application @relation(fields: [applicationId], references: [id])
+  roundNumber   Int
+  type          String
+  status        String      @default("pending")
+  scheduledAt   DateTime?
+  completedAt   DateTime?
+  notes         String?
+  createdAt     DateTime    @default(now())
+}
+
+model Email {
+  id            String      @id @default(cuid())
+  applicationId String
+  application   Application @relation(fields: [applicationId], references: [id])
+  gmailId       String      @unique
+  subject       String
+  body          String
+  from          String
+  receivedAt    DateTime
+  category      String
+  aiSummary     String?
+  createdAt     DateTime    @default(now())
+}
