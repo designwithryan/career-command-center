@@ -4,7 +4,22 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/career-command-center/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>career-hub</title>
+    <title>Career Command Center</title>
+    <script>
+      // Restore path encoded by 404.html redirect
+      (function () {
+        var p = window.location.search
+        if (p[1] === 'p' && p[2] === '=') {
+          var path = p.slice(3).split('&q=')
+          window.history.replaceState(
+            null, null,
+            window.location.pathname.replace(/\/$/, '') + '/' + path[0].replace(/~and~/g, '&') +
+            (path[1] ? '?' + path[1].replace(/~and~/g, '&') : '') +
+            window.location.hash
+          )
+        }
+      })()
+    </script>
     <script type="module" crossorigin src="/career-command-center/assets/index-BP3J2h-f.js"></script>
     <link rel="stylesheet" crossorigin href="/career-command-center/assets/index-CIbOIXTJ.css">
   </head>
